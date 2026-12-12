@@ -1,6 +1,6 @@
 project:
   title: "Dual Clock Asynchronous FIFO"
-  author: "Manjunath raje urs B, Kiran chavan, P Siva santosh, Jayashri ,Dr Shylashree"
+  author: "Manjunath raje urs B, Kiran chavan, P Siva santosh, Jayasri ,Dr Shylashree"
   description: "Four-entry eight-bit asynchronous FIFO with Gray pointers"
   language: "Verilog"
   clock_hz: 1000000
